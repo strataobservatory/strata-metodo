@@ -16,10 +16,11 @@ Here that same text has a stable address.
 
 | Version | Days it governs in this archive | SHA-256 of the text | Note |
 |---|---|---|---|
-| 14.1 | from 2026-12-05 — **in force** | `97dbfd8c9887f30ebf2662229ddbd066bfd41ecadedabafe7f34ff8ef8fc59c4` | sealed |
+| 14.2 | from 2026-12-25 — **in force** | `b1e80a409e055053a22ddc8a1cd354d33f9ac1864136767c08516db0b1c04632` | sealed; published 2026-12-25 |
+| 14.1 | 2026-12-05 to 2026-12-24 | `97dbfd8c9887f30ebf2662229ddbd066bfd41ecadedabafe7f34ff8ef8fc59c4` | sealed |
 | 14 | 2026-11-16 to 2026-12-04 | `dd142ef217d26d475aeead7a9f8720eaea0819541e0805649f34a537ecd7db1c` | sealed |
-| 13.1 | 2026-11-12 to 2026-11-15 | `55c01349482a8310de13db36b3fe1716f15f0c3dd4e052846cebfe2351765d29` | sealed |
-| 13 | 2026-11-07 to 2026-11-11 | `e1e9f35a0b87b34c2a5d6f6a8bb9f68bac9e33722dd5d0883714e2fbbd717c44` | sealed |
+| 13.1 | 2026-11-12 to 2026-11-15 | `55c01349482a8310de13db36b3fe1716f15f0c3dd4e052846cebfe2351765d29` | sealed; published 2026-11-13 |
+| 13 | 2026-11-07 to 2026-11-11 | `e1e9f35a0b87b34c2a5d6f6a8bb9f68bac9e33722dd5d0883714e2fbbd717c44` | sealed; published 2026-11-13 |
 | 12 | 2026-11-02 to 2026-11-06 | `6386c07e6283534bf48dbc46f704d7710b007b632cf0be14cfbada404ff1a46c` | sealed |
 | 11.2 | 2026-10-24 to 2026-11-01 | `e2917f93a4cee717784abc5f23ae94338b0e29d473b0a020b176dd7e6d6c9293` | sealed |
 | 11.1 | 2026-10-22 to 2026-10-23 | `0b258674d953b7b08e182e219d8b4b3c5d196fc15ec3e80958c455a3b02929da` | sealed |
